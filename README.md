@@ -16,9 +16,16 @@ Computer Science student at the **Arab Academy for Science, Technology and Marit
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 📌 Coursework Projects
+
+**🔄 [Skill Swap](https://github.com/Omar-debug-bot/Skill-Swap)** — Skill-trading mobile app
+Flutter, Dart, Firebase Authentication, Cloud Firestore — students post skills they can teach, explore others' skills live, and send swap requests with accept/decline. *Team project.*
 
 **🚗 [US Accident Severity Predictor](https://github.com/Omar-debug-bot/US-Accident-Predictor)** — Machine learning web app
 Python, scikit-learn (TF-IDF + Logistic Regression), Flask, Leaflet, Three.js — predicts accident severity (1–4) from location and weather on the Kaggle US Accidents dataset, compares 4 models, and shows the accident on a map and in 3D. *Team project.*
