@@ -20,6 +20,9 @@ Computer Science student at the **Arab Academy for Science, Technology and Marit
 
 ### 📌 Coursework Projects
 
+**🚗 [US Accident Severity Predictor](https://github.com/Omar-debug-bot/US-Accident-Predictor)** — Machine learning web app
+Python, scikit-learn (TF-IDF + Logistic Regression), Flask, Leaflet, Three.js — predicts accident severity (1–4) from location and weather on the Kaggle US Accidents dataset, compares 4 models, and shows the accident on a map and in 3D. *Team project.*
+
 **🛒 [FreshMart](https://github.com/Omar-debug-bot/Advanced-programming-project)** — Online supermarket system
 Java, Spring Boot, Spring Data JPA, H2 Database, Thymeleaf — product catalog, cart, and order management. *Team project.*
 
